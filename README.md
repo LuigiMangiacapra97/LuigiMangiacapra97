@@ -10,8 +10,6 @@ Hi! I’m Luigi Mangiacapra 👋, a Full-Stack Developer with 7+ years of experi
 
 ## 🚀 Personal projects
 
-## 🚀 Personal projects
-
 | Project       | Description                                                                                                                                                                                        | Stack                                                             | Link                 | Status      |
 | ------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------- | -------------------- | ----------- |
 | **VenuePlay** | B2B platform for commercial activities, physical and/or online, with gamification, loyalty, and analytics.                                                                                         | Angular · Node.js (Express + Socket.io + MySql2) · MySQL · Stripe | -                    | On break    |
